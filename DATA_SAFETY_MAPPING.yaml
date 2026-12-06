@@ -1,0 +1,9 @@
+mapping:
+  - data_type: "Game Progress"
+    collected: true
+    purpose: "Functionality"
+    storage: "Local"
+    shared: false
+
+safety_section_csv_preview:
+  - "No personal data collected. Progress stored locally."

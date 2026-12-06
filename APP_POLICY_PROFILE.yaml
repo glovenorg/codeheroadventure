@@ -1,0 +1,28 @@
+app_identity:
+  app_name: Code Hero Adventure
+  package_name: org.gloven.codeheroadventure
+  developer_display_name: Playtime Programmers
+  support_email: glovenstudent@gmail.com
+  privacy_policy_url: https://gloven.org/privacy/codeheroadventure (placeholder)
+
+target_audience:
+  primary_age_group: "Children & Everyone"
+  includes_children: true
+  family_friendly: true
+
+category: Education / Games
+
+data_practices:
+  collection:
+    - data_type: "Level Progress"
+      purpose: "App Functionality"
+      collected: true
+      storage: "Local"
+      shared: false
+  sharing:
+    - none: true
+
+families_policy:
+  ads: false
+  purchases: false
+  content: "Coding education for kids. Safe, no tracking."
